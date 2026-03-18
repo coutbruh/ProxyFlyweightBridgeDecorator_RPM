@@ -1,0 +1,14 @@
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\bin\Debug\net8.0\ProxyFlyweightBridgeDecorator.exe
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\bin\Debug\net8.0\ProxyFlyweightBridgeDecorator.deps.json
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\bin\Debug\net8.0\ProxyFlyweightBridgeDecorator.runtimeconfig.json
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\bin\Debug\net8.0\ProxyFlyweightBridgeDecorator.dll
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\bin\Debug\net8.0\ProxyFlyweightBridgeDecorator.pdb
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.AssemblyInfoInputs.cache
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.AssemblyInfo.cs
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.csproj.CoreCompileInputs.cache
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.dll
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\refint\ProxyFlyweightBridgeDecorator.dll
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.pdb
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ProxyFlyweightBridgeDecorator.genruntimeconfig.cache
+C:\Users\julia\source\repos\ProxyFlyweightBridgeDecorator\obj\Debug\net8.0\ref\ProxyFlyweightBridgeDecorator.dll
